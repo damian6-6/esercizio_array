@@ -115,7 +115,7 @@ namespace esercizio_array
             int[] saldi = { 11534, -2345, 3451, 127, 45673, -13, 3452 };
             lbl_neg.Text = "persone: ";
 
-            for ( int i =0; i < saldi.Length; i++)
+            for ( int i = 0; i < saldi.Length; i++)
             {
                 if (saldi[i] < 0)
                 {
@@ -132,7 +132,7 @@ namespace esercizio_array
             int max = 0;
      
 
-            for ( int i=0; i < saldi.Length; i++)
+            for ( int i = 0; i < saldi.Length; i++)
             {
                 if (i == 0)
                 {
@@ -161,8 +161,45 @@ namespace esercizio_array
 
         private void button6_Click(object sender, EventArgs e)
         {
-            string[] nomi = { "Rossi Mario", "Bianchi Luigi", "Belli Giulia", "Dotti Fabio", "Merli Gianna", "Zeri Giulio", "Botti Maria" };
+            string[] nomi = { "Rossi", "Bianchi", "Belli", "Dotti", "Merli", "Zeri", "Botti" };
+            string[] conti = { "11264", "99780", "00342", "03419", "34562", "09887", "02341" };
             int[] saldi = { 11534, -2345, 3451, 127, 45673, -13, 3452 };
+            int n = saldi.Length;
+
+            for (int i = 0; i < n - 1; i++)
+            {
+                for (int j = i + 1; j < n; j++)
+                {
+                    if (saldi[i] > saldi[j])
+                    {
+                        
+                        int tempSaldo = saldi[i];
+                        saldi[i] = saldi[j];
+                        saldi[j] = tempSaldo;
+
+                       
+                        string tempNome = nomi[i];
+                        nomi[i] = nomi[j];
+                        nomi[j] = tempNome;
+
+                      
+                        string tempConto = conti[i];
+                        conti[i] = conti[j];
+                        conti[j] = tempConto;
+                    }
+                }
+            }
+
+            
+            lbl_crescente.Text = "";
+
+            for (int i = 0; i < n; i++)
+            {
+                lbl_crescente.Text += nomi[i] + "\n";
+            }
         }
+
+
     }
-}
+    }
+
