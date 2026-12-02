@@ -48,8 +48,7 @@
             this.lbl_media = new System.Windows.Forms.Label();
             this.lbl_max = new System.Windows.Forms.Label();
             this.btn_nomi = new System.Windows.Forms.Button();
-            this.btn_numero = new System.Windows.Forms.Button();
-            this.btn_saldo = new System.Windows.Forms.Button();
+            this.lbl_aura = new System.Windows.Forms.Label();
             this.SuspendLayout();
             // 
             // btn_persaldo
@@ -58,7 +57,7 @@
             this.btn_persaldo.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btn_persaldo.ForeColor = System.Drawing.Color.Blue;
             this.btn_persaldo.Location = new System.Drawing.Point(85, 347);
-            this.btn_persaldo.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.btn_persaldo.Margin = new System.Windows.Forms.Padding(4);
             this.btn_persaldo.Name = "btn_persaldo";
             this.btn_persaldo.Size = new System.Drawing.Size(137, 60);
             this.btn_persaldo.TabIndex = 0;
@@ -72,7 +71,7 @@
             this.btn_consaldo.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btn_consaldo.ForeColor = System.Drawing.Color.Blue;
             this.btn_consaldo.Location = new System.Drawing.Point(85, 444);
-            this.btn_consaldo.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.btn_consaldo.Margin = new System.Windows.Forms.Padding(4);
             this.btn_consaldo.Name = "btn_consaldo";
             this.btn_consaldo.Size = new System.Drawing.Size(137, 58);
             this.btn_consaldo.TabIndex = 1;
@@ -85,8 +84,8 @@
             this.lst_nomi.BackColor = System.Drawing.Color.MintCream;
             this.lst_nomi.FormattingEnabled = true;
             this.lst_nomi.ItemHeight = 16;
-            this.lst_nomi.Location = new System.Drawing.Point(85, 42);
-            this.lst_nomi.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.lst_nomi.Location = new System.Drawing.Point(83, 60);
+            this.lst_nomi.Margin = new System.Windows.Forms.Padding(4);
             this.lst_nomi.Name = "lst_nomi";
             this.lst_nomi.Size = new System.Drawing.Size(189, 132);
             this.lst_nomi.TabIndex = 2;
@@ -96,8 +95,8 @@
             this.lst_conti.BackColor = System.Drawing.Color.MintCream;
             this.lst_conti.FormattingEnabled = true;
             this.lst_conti.ItemHeight = 16;
-            this.lst_conti.Location = new System.Drawing.Point(421, 42);
-            this.lst_conti.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.lst_conti.Location = new System.Drawing.Point(331, 60);
+            this.lst_conti.Margin = new System.Windows.Forms.Padding(4);
             this.lst_conti.Name = "lst_conti";
             this.lst_conti.Size = new System.Drawing.Size(179, 132);
             this.lst_conti.TabIndex = 3;
@@ -107,8 +106,8 @@
             this.lst_saldi.BackColor = System.Drawing.Color.MintCream;
             this.lst_saldi.FormattingEnabled = true;
             this.lst_saldi.ItemHeight = 16;
-            this.lst_saldi.Location = new System.Drawing.Point(728, 42);
-            this.lst_saldi.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.lst_saldi.Location = new System.Drawing.Point(569, 60);
+            this.lst_saldi.Margin = new System.Windows.Forms.Padding(4);
             this.lst_saldi.Name = "lst_saldi";
             this.lst_saldi.Size = new System.Drawing.Size(197, 132);
             this.lst_saldi.TabIndex = 4;
@@ -119,7 +118,7 @@
             this.btn_neg.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btn_neg.ForeColor = System.Drawing.Color.Blue;
             this.btn_neg.Location = new System.Drawing.Point(441, 224);
-            this.btn_neg.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.btn_neg.Margin = new System.Windows.Forms.Padding(4);
             this.btn_neg.Name = "btn_neg";
             this.btn_neg.Size = new System.Drawing.Size(140, 65);
             this.btn_neg.TabIndex = 5;
@@ -133,7 +132,7 @@
             this.btn_max.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btn_max.ForeColor = System.Drawing.Color.Blue;
             this.btn_max.Location = new System.Drawing.Point(743, 341);
-            this.btn_max.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.btn_max.Margin = new System.Windows.Forms.Padding(4);
             this.btn_max.Name = "btn_max";
             this.btn_max.Size = new System.Drawing.Size(136, 66);
             this.btn_max.TabIndex = 6;
@@ -147,7 +146,7 @@
             this.btn_media.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btn_media.ForeColor = System.Drawing.Color.Blue;
             this.btn_media.Location = new System.Drawing.Point(743, 225);
-            this.btn_media.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.btn_media.Margin = new System.Windows.Forms.Padding(4);
             this.btn_media.Name = "btn_media";
             this.btn_media.Size = new System.Drawing.Size(136, 64);
             this.btn_media.TabIndex = 7;
@@ -161,7 +160,7 @@
             this.button6.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.button6.ForeColor = System.Drawing.Color.Blue;
             this.button6.Location = new System.Drawing.Point(441, 341);
-            this.button6.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.button6.Margin = new System.Windows.Forms.Padding(4);
             this.button6.Name = "button6";
             this.button6.Size = new System.Drawing.Size(136, 78);
             this.button6.TabIndex = 8;
@@ -173,7 +172,7 @@
             // 
             this.txt_conto.BackColor = System.Drawing.Color.Cyan;
             this.txt_conto.Location = new System.Drawing.Point(89, 233);
-            this.txt_conto.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txt_conto.Margin = new System.Windows.Forms.Padding(4);
             this.txt_conto.Name = "txt_conto";
             this.txt_conto.Size = new System.Drawing.Size(132, 22);
             this.txt_conto.TabIndex = 9;
@@ -182,7 +181,7 @@
             // 
             this.txt_nome.BackColor = System.Drawing.Color.Cyan;
             this.txt_nome.Location = new System.Drawing.Point(89, 293);
-            this.txt_nome.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txt_nome.Margin = new System.Windows.Forms.Padding(4);
             this.txt_nome.Name = "txt_nome";
             this.txt_nome.Size = new System.Drawing.Size(132, 22);
             this.txt_nome.TabIndex = 10;
@@ -278,38 +277,25 @@
             // btn_nomi
             // 
             this.btn_nomi.BackColor = System.Drawing.Color.LemonChiffon;
-            this.btn_nomi.Location = new System.Drawing.Point(299, 89);
-            this.btn_nomi.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.btn_nomi.Location = new System.Drawing.Point(834, 89);
+            this.btn_nomi.Margin = new System.Windows.Forms.Padding(4);
             this.btn_nomi.Name = "btn_nomi";
-            this.btn_nomi.Size = new System.Drawing.Size(100, 47);
+            this.btn_nomi.Size = new System.Drawing.Size(116, 69);
             this.btn_nomi.TabIndex = 19;
-            this.btn_nomi.Text = "STAMPA NOMI";
+            this.btn_nomi.Text = "STAMPA NOMI CONTI E SALDI";
             this.btn_nomi.UseVisualStyleBackColor = false;
             this.btn_nomi.Click += new System.EventHandler(this.btn_nomi_Click);
             // 
-            // btn_numero
+            // lbl_aura
             // 
-            this.btn_numero.BackColor = System.Drawing.Color.LemonChiffon;
-            this.btn_numero.Location = new System.Drawing.Point(609, 89);
-            this.btn_numero.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
-            this.btn_numero.Name = "btn_numero";
-            this.btn_numero.Size = new System.Drawing.Size(100, 47);
-            this.btn_numero.TabIndex = 20;
-            this.btn_numero.Text = "STAMPA CONTI";
-            this.btn_numero.UseVisualStyleBackColor = false;
-            this.btn_numero.Click += new System.EventHandler(this.btn_numero_Click);
-            // 
-            // btn_saldo
-            // 
-            this.btn_saldo.BackColor = System.Drawing.Color.LemonChiffon;
-            this.btn_saldo.Location = new System.Drawing.Point(951, 89);
-            this.btn_saldo.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
-            this.btn_saldo.Name = "btn_saldo";
-            this.btn_saldo.Size = new System.Drawing.Size(100, 47);
-            this.btn_saldo.TabIndex = 21;
-            this.btn_saldo.Text = "STAMPA SALDI";
-            this.btn_saldo.UseVisualStyleBackColor = false;
-            this.btn_saldo.Click += new System.EventHandler(this.btn_saldo_Click);
+            this.lbl_aura.AutoSize = true;
+            this.lbl_aura.Font = new System.Drawing.Font("Microsoft YaHei UI", 19.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbl_aura.ForeColor = System.Drawing.SystemColors.MenuText;
+            this.lbl_aura.Location = new System.Drawing.Point(166, 11);
+            this.lbl_aura.Name = "lbl_aura";
+            this.lbl_aura.Size = new System.Drawing.Size(527, 45);
+            this.lbl_aura.TabIndex = 20;
+            this.lbl_aura.Text = "CENTRAL BANKAURA DAXXT";
             // 
             // Form1
             // 
@@ -317,8 +303,7 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.PaleTurquoise;
             this.ClientSize = new System.Drawing.Size(1067, 554);
-            this.Controls.Add(this.btn_saldo);
-            this.Controls.Add(this.btn_numero);
+            this.Controls.Add(this.lbl_aura);
             this.Controls.Add(this.btn_nomi);
             this.Controls.Add(this.lbl_max);
             this.Controls.Add(this.lbl_media);
@@ -339,7 +324,7 @@
             this.Controls.Add(this.lst_nomi);
             this.Controls.Add(this.btn_consaldo);
             this.Controls.Add(this.btn_persaldo);
-            this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.Margin = new System.Windows.Forms.Padding(4);
             this.Name = "Form1";
             this.Text = "Form1";
             this.ResumeLayout(false);
@@ -369,8 +354,7 @@
         private System.Windows.Forms.Label lbl_media;
         private System.Windows.Forms.Label lbl_max;
         private System.Windows.Forms.Button btn_nomi;
-        private System.Windows.Forms.Button btn_numero;
-        private System.Windows.Forms.Button btn_saldo;
+        private System.Windows.Forms.Label lbl_aura;
     }
 }
 
