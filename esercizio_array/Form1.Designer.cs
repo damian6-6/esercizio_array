@@ -309,12 +309,13 @@
             // 
             // btn_conferma
             // 
+            this.btn_conferma.BackColor = System.Drawing.Color.Aqua;
             this.btn_conferma.Location = new System.Drawing.Point(546, 375);
             this.btn_conferma.Name = "btn_conferma";
             this.btn_conferma.Size = new System.Drawing.Size(75, 23);
             this.btn_conferma.TabIndex = 24;
-            this.btn_conferma.Text = "btn_conferma";
-            this.btn_conferma.UseVisualStyleBackColor = true;
+            this.btn_conferma.Text = "CONFERMA";
+            this.btn_conferma.UseVisualStyleBackColor = false;
             this.btn_conferma.Click += new System.EventHandler(this.btn_conferma_Click);
             // 
             // Form1

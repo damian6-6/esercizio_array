@@ -207,7 +207,7 @@ namespace esercizio_array
             Random rnd = new Random();
             int indice = lst_nomi.SelectedIndex;
 
-            // Controlla che ci sia una riga selezionata e che la TextBox non sia vuota
+            
             if (indice == -1)
             {
                 MessageBox.Show("Seleziona prima un cliente dalla lista!");
@@ -220,14 +220,13 @@ namespace esercizio_array
                 return;
             }
 
-            // 1. Genera un conto casuale di 5 cifre (da 00000 a 99999)
-            // .ToString("D5") aggiunge gli zeri davanti se il numero è minore di 10000 (es. 342 -> "00342")
+            
             string nuovoConto = rnd.Next(0, 100000).ToString("D5");
 
-            // 2. Genera un saldo casuale (esempio: tra -5000 e +50000)
+            
             int nuovoSaldo = rnd.Next(-5000, 50001);
 
-            // 3. Aggiorna tutte e tre le ListBox alla stessa posizione (indice)
+           
             lst_nomi.Items[indice] = txt_nuovonome.Text;
             lst_conti.Items[indice] = nuovoConto;
             lst_saldi.Items[indice] = nuovoSaldo.ToString();
@@ -237,10 +236,10 @@ namespace esercizio_array
         {
             int indice = lst_nomi.SelectedIndex;
 
-            // Controlla che ci sia effettivamente una riga selezionata
+            
             if (indice != -1)
             {
-                // Seleziona la stessa riga anche nelle altre due ListBox
+                
                 lst_conti.SelectedIndex = indice;
                 lst_saldi.SelectedIndex = indice;
 
