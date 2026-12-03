@@ -186,7 +186,67 @@ namespace esercizio_array
             }
         }
 
+        private void btn_su_Click(object sender, EventArgs e)
+        {
+            if (lst_nomi.SelectedIndex > 0)
+            {
+                lst_nomi.SelectedIndex--;
+            }
+        }
 
+        private void btn_giu_Click(object sender, EventArgs e)
+        {
+            if (lst_nomi.SelectedIndex < lst_nomi.Items.Count - 1)
+            {
+                lst_nomi.SelectedIndex++;
+            }
+        }
+
+        private void btn_conferma_Click(object sender, EventArgs e)
+        {
+            Random rnd = new Random();
+            int indice = lst_nomi.SelectedIndex;
+
+            // Controlla che ci sia una riga selezionata e che la TextBox non sia vuota
+            if (indice == -1)
+            {
+                MessageBox.Show("Seleziona prima un cliente dalla lista!");
+                return;
+            }
+
+            if (string.IsNullOrWhiteSpace(txt_nuovonome.Text))
+            {
+                MessageBox.Show("Inserisci un nome valido!");
+                return;
+            }
+
+            // 1. Genera un conto casuale di 5 cifre (da 00000 a 99999)
+            // .ToString("D5") aggiunge gli zeri davanti se il numero è minore di 10000 (es. 342 -> "00342")
+            string nuovoConto = rnd.Next(0, 100000).ToString("D5");
+
+            // 2. Genera un saldo casuale (esempio: tra -5000 e +50000)
+            int nuovoSaldo = rnd.Next(-5000, 50001);
+
+            // 3. Aggiorna tutte e tre le ListBox alla stessa posizione (indice)
+            lst_nomi.Items[indice] = txt_nuovonome.Text;
+            lst_conti.Items[indice] = nuovoConto;
+            lst_saldi.Items[indice] = nuovoSaldo.ToString();
+        }
+
+        private void lst_nomi_SelectedIndexChanged(object sender, EventArgs e)
+        {
+            int indice = lst_nomi.SelectedIndex;
+
+            // Controlla che ci sia effettivamente una riga selezionata
+            if (indice != -1)
+            {
+                // Seleziona la stessa riga anche nelle altre due ListBox
+                lst_conti.SelectedIndex = indice;
+                lst_saldi.SelectedIndex = indice;
+
+               
+            }
+        }
     }
     }
 
