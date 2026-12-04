@@ -234,17 +234,7 @@ namespace esercizio_array
 
         private void lst_nomi_SelectedIndexChanged(object sender, EventArgs e)
         {
-            int indice = lst_nomi.SelectedIndex;
-
-            
-            if (indice != -1)
-            {
-                
-                lst_conti.SelectedIndex = indice;
-                lst_saldi.SelectedIndex = indice;
-
-               
-            }
+             
         }
     }
     }
